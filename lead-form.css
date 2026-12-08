@@ -1,1 +1,93 @@
-.lead-capture{padding:90px clamp(22px,5vw,78px);background:#e9e7e1}.lead-heading{margin-bottom:38px}.lead-heading h2{font-size:clamp(42px,5vw,76px)}.lead-embed{max-width:650px;min-height:900px;margin:0 auto;overflow:hidden;background:#fff;border-radius:6px}.lead-embed iframe{display:block;width:100%;min-height:900px;border:0;background:#fff}@media(max-width:700px){.lead-capture{padding:70px 16px}.lead-heading{margin-bottom:26px}.lead-embed,.lead-embed iframe{min-height:1000px}}
+.lead-capture {
+  padding: clamp(72px, 9vw, 128px) clamp(22px, 5vw, 78px);
+  background: #e9e7e1;
+}
+
+.lead-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.65fr);
+  align-items: end;
+  column-gap: clamp(28px, 6vw, 92px);
+  row-gap: 14px;
+  margin: 0 auto 42px;
+  max-width: 1280px;
+}
+
+.lead-heading .eyebrow {
+  grid-column: 1;
+  margin: 0;
+}
+
+.lead-heading h2 {
+  grid-column: 1;
+  grid-row: 2;
+  margin: 0;
+  font-size: clamp(48px, 6.1vw, 88px);
+  line-height: 0.98;
+  letter-spacing: -0.075em;
+}
+
+.lead-heading > p:last-child {
+  grid-column: 2;
+  grid-row: 2;
+  max-width: 360px;
+  margin: 0 0 7px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #666862;
+}
+
+.lead-embed {
+  max-width: 860px;
+  min-height: 900px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid rgba(27, 27, 26, 0.08);
+  border-radius: 12px;
+  box-shadow: 0 18px 48px rgba(27, 27, 26, 0.07);
+}
+
+.lead-embed iframe {
+  display: block;
+  width: 100%;
+  min-height: 900px;
+  border: 0;
+  background: #fff;
+}
+
+@media (max-width: 700px) {
+  .lead-capture {
+    padding: 72px 16px;
+  }
+
+  .lead-heading {
+    display: block;
+    margin-bottom: 28px;
+  }
+
+  .lead-heading .eyebrow {
+    margin-bottom: 16px;
+  }
+
+  .lead-heading h2 {
+    margin-bottom: 15px;
+    font-size: clamp(42px, 11vw, 58px);
+    line-height: 1;
+  }
+
+  .lead-heading > p:last-child {
+    max-width: 420px;
+    margin: 0;
+    font-size: 14px;
+  }
+
+  .lead-embed {
+    min-height: 1000px;
+    border-radius: 10px;
+  }
+
+  .lead-embed iframe {
+    min-height: 1000px;
+  }
+}
